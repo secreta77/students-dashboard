@@ -1,0 +1,138 @@
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+::selection{
+    background-color: yellow;
+    color: green;
+}
+
+h1::before{
+    content: "🏋🏾";
+    font-size: 100px;
+    
+}
+
+
+
+
+
+
+
+header{
+
+    p::first-letter{
+    color: red;
+    font-size: 20px;
+}
+
+
+p::first-line{
+    color: green;
+    background-color: blue;
+}
+
+input:focus{
+    outline: none;
+    border: 3px solid blue;
+
+}
+
+button:active{
+    transform: scale(0.85);
+
+}
+
+button:hover{
+    background-color: green;
+    color: blue;
+}
+
+
+
+}
+
+
+main{
+    li:first-child{
+        color: red;
+        
+    }
+
+
+
+    li:nth-child(even){
+        color: green;
+    }
+
+    li:last-child{
+        color: blue;
+    }
+
+    li:not(:first-child):hover{
+        color: aqua;
+    }
+
+    li:nth-child(2){
+        
+    color: purple; 
+    }
+
+
+
+    .cards-container{
+        
+        display: flex;
+        gap: 30px;
+        margin: 30px 30px;
+
+
+
+        .card{
+            border: 1px solid black;
+            padding: 15px 30px;
+            
+
+            p{
+                margin-top: 10px;
+            }
+
+
+         
+        }
+
+
+    .card:first-child:hover {
+        background-color: red;
+    }
+
+
+    .card:nth-child(2):hover{
+        background-color: blue;
+    }
+
+    .card:last-child:hover{
+        background-color: green;
+    }
+
+    .card:nth-child(2):hover::after{
+        content: "დამატებითი ტექსტი";
+    }
+
+    }
+}
+
+
+
+footer {
+    span::after {
+        content: " - დამატებული ტექსტი";
+        color: gray;
+    }
+}
+
+
+
+

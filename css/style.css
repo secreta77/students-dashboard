@@ -1,0 +1,86 @@
+@charset "UTF-8";
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+::-moz-selection {
+  background-color: yellow;
+  color: green;
+}
+
+::selection {
+  background-color: yellow;
+  color: green;
+}
+
+h1::before {
+  content: "🏋🏾";
+  font-size: 100px;
+}
+
+header p::first-letter {
+  color: red;
+  font-size: 20px;
+}
+header p::first-line {
+  color: green;
+  background-color: blue;
+}
+header input:focus {
+  outline: none;
+  border: 3px solid blue;
+}
+header button:active {
+  transform: scale(0.85);
+}
+header button:hover {
+  background-color: green;
+  color: blue;
+}
+
+main li:first-child {
+  color: red;
+}
+main li:nth-child(even) {
+  color: green;
+}
+main li:last-child {
+  color: blue;
+}
+main li:not(:first-child):hover {
+  color: aqua;
+}
+main li:nth-child(2) {
+  color: purple;
+}
+main .cards-container {
+  display: flex;
+  gap: 30px;
+  margin: 30px 30px;
+}
+main .cards-container .card {
+  border: 1px solid black;
+  padding: 15px 30px;
+}
+main .cards-container .card p {
+  margin-top: 10px;
+}
+main .cards-container .card:first-child:hover {
+  background-color: red;
+}
+main .cards-container .card:nth-child(2):hover {
+  background-color: blue;
+}
+main .cards-container .card:last-child:hover {
+  background-color: green;
+}
+main .cards-container .card:nth-child(2):hover::after {
+  content: "დამატებითი ტექსტი";
+}
+
+footer span::after {
+  content: " - დამატებული ტექსტი";
+  color: gray;
+}/*# sourceMappingURL=style.css.map */
